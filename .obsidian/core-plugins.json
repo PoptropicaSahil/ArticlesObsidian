@@ -27,5 +27,6 @@
   "file-recovery": true,
   "publish": false,
   "sync": true,
-  "bases": false
+  "bases": false,
+  "webviewer": false
 }

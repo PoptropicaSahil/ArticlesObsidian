@@ -28,23 +28,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ArunRajkumar_PRML/Lec 13-30.md",
+                "file": "ArunRajkumar_PRML/Lecture 30+.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Lec 13-30"
+              "title": "Lecture 30+"
             }
           },
           {
             "id": "8dcb65b2a8bae25c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "ArunRajkumar_PRML/Golden Algebra 2.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Golden Algebra 2"
             }
           }
         ],
@@ -202,6 +207,10 @@
   },
   "active": "c0e9994c521f05dc",
   "lastOpenFiles": [
+    "ArunRajkumar_PRML/Lec 13-30.md",
+    "ArunRajkumar_PRML/Golden Algebra 2.md",
+    "Pasted image 20261117061401.png",
+    "ArunRajkumar_PRML/Pasted image 20261115194133.png",
     "ArunRajkumar_PRML/Pasted image 20261109150858.png",
     "ArunRajkumar_PRML/Pasted image 20261109150708.png",
     "ArunRajkumar_PRML/Lecture 30+.md",
@@ -212,12 +221,8 @@
     "ArunRajkumar_PRML/Pasted image 20261109150112.png",
     "ArunRajkumar_PRML/Pasted image 20261109151037.png",
     "ArunRajkumar_PRML/Lec 1-11.md",
-    "ArunRajkumar_PRML/Lec 13-30.md",
     "Lecture 13-30.md",
     "Lecture 30+.md",
-    "Pasted image 20261109151037.png",
-    "Pasted image 20261109150858.png",
-    "Pasted image 20261109150802.png",
     "ArunRajkumar_PRML/Golden Algebra.md",
     "ArunRajkumar_PRML/Lectures_1_11.md",
     "ArunRajkumar_PRML/Drawing 2026-11-08 18.37.34.excalidraw.md",
@@ -241,7 +246,6 @@
     "Templates",
     "2026-10-22.md",
     "Kipply_TransformerInferenceArithmetic",
-    "SumanDebnath_DistributedTraining/source.md",
     "Pytorch_KnowledgeDistillation/source.txt",
     "AlisaLiu_MathNotes/source.txt",
     "SumanDebnath_DistributedTraining/source.txt",
