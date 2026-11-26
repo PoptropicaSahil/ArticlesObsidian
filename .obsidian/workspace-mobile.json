@@ -23,33 +23,18 @@
             }
           },
           {
-            "id": "c0e9994c521f05dc",
+            "id": "5a62ce9fd665beb6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ArunRajkumar_PRML/Lecture 30+.md",
+                "file": "ArunRajkumar_PRML/Lec 41-51.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 30+"
-            }
-          },
-          {
-            "id": "8dcb65b2a8bae25c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ArunRajkumar_PRML/Golden Algebra 2.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Golden Algebra 2"
+              "title": "Lec 41-51"
             }
           }
         ],
@@ -182,7 +167,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "ArunRajkumar_PRML/Lec 13-30.md",
+            "file": "ArunRajkumar_PRML/Lec 41-51.md",
             "followCursor": false,
             "showSearch": true,
             "searchQuery": ""
@@ -205,25 +190,30 @@
       "obsidian-excalidraw-plugin:New drawing": true
     }
   },
-  "active": "c0e9994c521f05dc",
+  "active": "5a62ce9fd665beb6",
   "lastOpenFiles": [
-    "ArunRajkumar_PRML/Lec 13-30.md",
-    "ArunRajkumar_PRML/Golden Algebra 2.md",
-    "Pasted image 20261117061401.png",
-    "ArunRajkumar_PRML/Pasted image 20261115194133.png",
-    "ArunRajkumar_PRML/Pasted image 20261109150858.png",
-    "ArunRajkumar_PRML/Pasted image 20261109150708.png",
-    "ArunRajkumar_PRML/Lecture 30+.md",
-    "ArunRajkumar_PRML/Pasted image 20261109150802.png",
-    "ArunRajkumar_PRML/Pasted image 20261109150631.png",
-    "ArunRajkumar_PRML/Pasted image 20261109150429.png",
-    "ArunRajkumar_PRML/Pasted image 20261109150206.png",
-    "ArunRajkumar_PRML/Pasted image 20261109150112.png",
-    "ArunRajkumar_PRML/Pasted image 20261109151037.png",
+    "ArunRajkumar_PRML/Golden Algebra 4.md",
+    "ArunRajkumar_PRML/Lec 41-51.md",
+    "ArunRajkumar_PRML/fig_entropy.png",
+    "ArunRajkumar_PRML/fig_nb_boundary.png",
+    "ArunRajkumar_PRML/fig_linear_classifier.png",
+    "ArunRajkumar_PRML/fig_nb_mle_counting.png",
+    "ArunRajkumar_PRML/fig_nb_linear_weights.png",
+    "ArunRajkumar_PRML/fig_tree_boundary.png",
+    "ArunRajkumar_PRML/fig_knn_k.png",
+    "ArunRajkumar_PRML/fig_regression_fails.png",
+    "ArunRajkumar_PRML/fig_nb_bayes_rule.png",
+    "ArunRajkumar_PRML/fig_gaussian_boundary.png",
+    "ArunRajkumar_PRML/Lectures 41-51.md",
     "ArunRajkumar_PRML/Lec 1-11.md",
+    "ArunRajkumar_PRML/Golden Algebra 3.md",
+    "ArunRajkumar_PRML/Lecture 30+.md",
+    "ArunRajkumar_PRML/Lec 31-40.md.md",
+    "ArunRajkumar_PRML/Golden Algebra 2.md",
+    "ArunRajkumar_PRML/Golden Algebra.md",
+    "ArunRajkumar_PRML/Lec 13-30.md",
     "Lecture 13-30.md",
     "Lecture 30+.md",
-    "ArunRajkumar_PRML/Golden Algebra.md",
     "ArunRajkumar_PRML/Lectures_1_11.md",
     "ArunRajkumar_PRML/Drawing 2026-11-08 18.37.34.excalidraw.md",
     "SumanDebnath_LoraFirstPrinciples/debnsuma-github-io-my-blog-posts-lora-serverless-fine-tuning.md",
@@ -239,12 +229,7 @@
     "AleksaGordic_FlashAttention/source.md",
     "AleksaGordic_FlashAttention",
     "Zomato_Search/www-zomato-com-blog-search-that-reads-intent-not-just-string.md",
-    "Zomato_Search/source.md",
-    "Kipply_TransformerInferenceArithmetic/source.md",
-    "sources to read.md",
-    "Kipply_TransformerInferenceArithmetic/kipp-ly-p-transformer-inference-arithmetic.md",
     "Templates",
-    "2026-10-22.md",
     "Kipply_TransformerInferenceArithmetic",
     "Pytorch_KnowledgeDistillation/source.txt",
     "AlisaLiu_MathNotes/source.txt",
