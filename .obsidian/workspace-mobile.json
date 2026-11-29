@@ -6,6 +6,7 @@
       {
         "id": "8c487c2b908411eb",
         "type": "tabs",
+        "dimension": 53.429297205757834,
         "children": [
           {
             "id": "752ace71f272e59b",
@@ -28,17 +29,54 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ArunRajkumar_PRML/Lec 41-51.md",
+                "file": "ArunRajkumar_PRML/Golden Algebra 5.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Lec 41-51"
+              "title": "Golden Algebra 5"
+            }
+          },
+          {
+            "id": "95410970d3c14efe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ArunRajkumar_PRML/Lec 52-65.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Lec 52-65"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
+      },
+      {
+        "id": "fce4cea16be7542b",
+        "type": "tabs",
+        "dimension": 46.570702794242166,
+        "children": [
+          {
+            "id": "1f989f36d1ae2d70",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ArunRajkumar_PRML/Lec 52-65 Gemini.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Lec 52-65 Gemini"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -167,7 +205,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "ArunRajkumar_PRML/Lec 41-51.md",
+            "file": "ArunRajkumar_PRML/Lec 52-65 Gemini.md",
             "followCursor": false,
             "showSearch": true,
             "searchQuery": ""
@@ -190,20 +228,23 @@
       "obsidian-excalidraw-plugin:New drawing": true
     }
   },
-  "active": "5a62ce9fd665beb6",
+  "active": "1f989f36d1ae2d70",
   "lastOpenFiles": [
-    "ArunRajkumar_PRML/Golden Algebra 4.md",
+    "ArunRajkumar_PRML/Lec 52-65.md",
+    "ArunRajkumar_PRML/Lec 52-65 Gemini.md",
     "ArunRajkumar_PRML/Lec 41-51.md",
-    "ArunRajkumar_PRML/Pasted image 20261117061401.png",
-    "ArunRajkumar_PRML/Pasted image 20261125055833.jpg",
-    "ArunRajkumar_PRML/Pasted image 20261126130302.png",
-    "ArunRajkumar_PRML/Pasted image 20261126132749.png",
-    "ArunRajkumar_PRML/Pasted image 20261126132211.png",
-    "ArunRajkumar_PRML/fig_entropy.png",
-    "ArunRajkumar_PRML/fig_nb_boundary.png",
-    "ArunRajkumar_PRML/fig_linear_classifier.png",
-    "ArunRajkumar_PRML/fig_nb_mle_counting.png",
-    "ArunRajkumar_PRML/fig_nb_linear_weights.png",
+    "ArunRajkumar_PRML/Golden Algebra 5.md",
+    "ArunRajkumar_PRML/fig_sigmoid.png",
+    "ArunRajkumar_PRML/fig_perceptron_update_types.png",
+    "ArunRajkumar_PRML/fig_novikoff_sandwich.png",
+    "ArunRajkumar_PRML/fig_perceptron_cycle.png",
+    "ArunRajkumar_PRML/fig_soft_margin_slack_types.png",
+    "ArunRajkumar_PRML/fig_two_separators.png",
+    "ArunRajkumar_PRML/fig_perceptron_run.png",
+    "ArunRajkumar_PRML/fig_svm_support_vectors.png",
+    "ArunRajkumar_PRML/fig_svm_margin_width.png",
+    "ArunRajkumar_PRML/fig_separability.png",
+    "ArunRajkumar_PRML/Golden Algebra 4.md",
     "ArunRajkumar_PRML/Lectures 41-51.md",
     "ArunRajkumar_PRML/Lec 1-11.md",
     "ArunRajkumar_PRML/Golden Algebra 3.md",
@@ -226,9 +267,7 @@
     "AleksaGordic_FlashAttention/gordicaleksa-medium-com-eli5-flash-attention-5c44017022ad.md",
     "Templates/Template - Break Line.md",
     "Templates/Template - Multiplication.md",
-    "AleksaGordic_FlashAttention/source.md",
     "AleksaGordic_FlashAttention",
-    "Zomato_Search/www-zomato-com-blog-search-that-reads-intent-not-just-string.md",
     "Templates",
     "Kipply_TransformerInferenceArithmetic",
     "Pytorch_KnowledgeDistillation/source.txt",
