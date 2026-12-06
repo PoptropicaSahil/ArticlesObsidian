@@ -111,6 +111,13 @@ $= -(1-y)\,z - \log(1 + e^{-z})$ ✓ (the lecture's form)
 
 $⇒ \ell(w) = -\sum_i\log\left(1 + e^{-m_i}\right)$, $\quad m_i = (2y_i - 1)\,w^\top x_i$
 
+
+### Derivative Gemini easier
+
+
+---
+
+(Continue with usual golden algebra)
 ### 4b. Derivative of $\sigma$ and the gradient
 
 $\sigma'(z) = \dfrac{e^{-z}}{(1 + e^{-z})^2} = \sigma(z)\cdot\dfrac{e^{-z}}{1 + e^{-z}} = \sigma(z)(1 - \sigma(z))$ (max $\frac{1}{4}$ at $z = 0$)
