@@ -37,7 +37,7 @@ $⇒ c^* = x^\top w$ , if $w$ is a unit vector
 > [!NOTE] **THE GOLDEN RULE OF MATRIX DERIVATIVES: SHAPE MATCHING**
 > When you take the derivative (the gradient) of a scalar loss $L$ wrt vector $w$ → resulting gradient must have the exact same shape as $w$. If $w$ is a column vector, $\dfrac{\partial L}{\partial w}$ must also be a column vector
 
-$\dfrac{\partial}{\partial w} (x^\top w) = x \dfrac{\partial}{\partial w} (w^\top x) = x$
+$\dfrac{\partial}{\partial w} (x^\top w) = \dfrac{\partial}{\partial w} (w^\top x) = x$
 
 $\dfrac{\partial}{\partial w} (w^\top A w) = 2Aw$ (Quadratic rule)
 
@@ -242,13 +242,14 @@ Shape check inside bracket: $X^\top (n × d)$ times $w_k (d × 1)$ ⇒ $(n × 1)
 $\alpha_k = \dfrac{1}{n\lambda_k} X^\top w_k$ <br>
 $⇒ w_k = X\alpha_k$
 
-> **Every eigenvector is a weighted mix (linear combination) of the data points.** $\alpha_k$ = the weights
+> $\boxed{\text{Every eigenvector is a weighted mix (linear combination) of the data points}, \alpha_k = \text{the weights}}$
 
 
 ### 2. Solve for $\alpha_k$ (Pre-multiply trick)
 
 Substitute $w_k = X\alpha_k$ in the eigenvector equation
 
+$Cw_k = \lambda_k w_k$ <br>
 $\dfrac{1}{n}XX^\top (X\alpha_k) = \lambda_k (X\alpha_k)$ <br>
 $⇒ XX^\top X\alpha_k = n\lambda_k X\alpha_k$
 
@@ -268,7 +269,7 @@ $⇒ \text{similar to~} Cw_k = \lambda_k w_k$
 > [!NOTE] Takeaway
 > $\alpha_k$ is an eigenvector of the small matrix $K$ (eigenvalue $n\lambda_k$) <br>
 > 1. Build $K = X^\top X$ <br>
-> 2. Eigen-decompose $K$ → $\alpha_k$ <br>
+> 2. Eigen-decompose $K$ → $\beta_k$ → scale → $\alpha_k$ <br>
 > 3. $w_k = X\alpha_k$ → true principal components
 
 Normalisation (need $w_k$ unit vector)
@@ -317,6 +318,27 @@ $w_k = \sum_j \alpha_{kj}\phi(x_j)$ <br>
 $⇒ w_k^\top\phi(x) = \sum_j \alpha_{kj}\, k(x_j, x)$
 
 > Only dot products needed → swap in the kernel function
+
+
+### CRUX
+
+- **Start from linear dual form:**
+    - Earlier: $w_k = X\alpha_k = \sum_j \alpha_{kj} x_j$
+    - Map $x_j \to \phi(x_j)$: $w_k = \sum_j \alpha_{kj}\phi(x_j)$
+    - **Remember:** principal axis $w_k$ is a weighted sum of mapped training points (with weights $\alpha_{kj}$)
+        
+- **Why write $w_k$ if $\phi(x_j)$ is never computed?**
+    - We never build $w_k$ itself
+    - **WE ONLY NEED THE PROJECTION COORDINATE** $w_k^\top\phi(x)$
+    
+$w_k^\top\phi(x) = \left(\sum_j \alpha_{kj}\phi(x_j)\right)^\top \phi(x) = \sum_j \alpha_{kj}\big(\phi(x_j)^\top\phi(x)\big) = \sum_j \alpha_{kj}\, k(x_j, x)$
+        
+> [!NOTE] Takeaway
+> - Never compute $\phi$ or form $w_k$ explicitly
+> - To project any point $x$: evaluate $k(x_j, x)$ against all $n$ training points, multiply by $\alpha_{kj}$, and sum
+> - **Why reconstruction $\hat{x}_i$ fails:** projection only needs dot products $k(x_j, x)$; going back requires explicit coordinates in $\phi$-space and $\phi^{-1}$
+
+
 
 ---
 

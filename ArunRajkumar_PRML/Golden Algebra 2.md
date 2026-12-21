@@ -116,14 +116,16 @@ $⇒ \dfrac{d}{d\mu}\sum_i \vert{}x_i - \mu\vert{} = \#\{x_i < \mu\} - \#\{x_i >
 
 Zero when equally many points lie on each side ⇒ $\mu$ = **median** ✓
 
-> Squared distance ⇒ mean. Absolute distance ⇒ median. The assumed model decides the estimator
+> Squared distance ⇒ mean <br>
+> Absolute distance ⇒ median <br>
+> The assumed model decides the estimator
 
 ---
 
 ## 6. Beta prior ⇒ Beta posterior (conjugacy), MAP, posterior mean
 
 - Bernoulli Likelihood $\propto p^{n_H}(1-p)^{n_T}$
-- Beta prior $\propto p^{\alpha-1}(1-p)^{\beta-1}$ … beta is very flexible → good candidate for prior
+- Beta prior $\propto p^{\alpha-1}(1-p)^{\beta-1}$ … **beta is very flexible → good candidate for prior**
 
 ⇒ Posterior $\propto$ likelihood × prior … **Bayes theorem**
 
@@ -132,7 +134,9 @@ $= p^{\alpha + n_H - 1}(1-p)^{\beta + n_T - 1}$
 
 This is the shape of $\text{Beta}(\alpha + n_H,\ \beta + n_T)$ ✓ (the normaliser is whatever makes it integrate to 1, we never need to compute it)
 
-**MAP** = maximise the posterior. For $\text{Beta}(a, b)$ with $a = \alpha + n_H$, $b = \beta + n_T$
+**MAP** = maximise the posterior. For $\text{Beta}(a, b)$ with 
+- $a = \alpha + n_H$, 
+- $b = \beta + n_T$
 
 $\log(\text{posterior}) = (a-1)\log p + (b-1)\log(1-p) + \text{const}$ <br>
 $⇒ \dfrac{a-1}{p} - \dfrac{b-1}{1-p} = 0$ (same algebra as §3) <br>
@@ -153,7 +157,7 @@ $\dfrac{\alpha + n_H}{\alpha + \beta + n} = \underbrace{\dfrac{\alpha + \beta}{\
 $n \to \infty$ ⇒ weight on data $\to 1$ ⇒ estimate $\to$ MLE
 
 ---
-### ***Some explanation***
+### ***Some explanation (Gemini)***
 
 1. What is "Ghost Data" (Pseudo-counts)?
 
@@ -314,7 +318,7 @@ $⇒ \log\mathcal{L}(\theta^{(t+1)}) \geq \log\mathcal{L}(\theta^{(t)})$ ✓
 ---
 ## EMM INTUITION (Gemini)
 
-### 1. Decoding the Symbols: $i$, $k$, $\theta$, and "Where is $\theta$ on the RHS?"
+### 1. Decoding the Symbols: $i$, $k$, $\theta$"
 
 - **$i$ = Individual data point** ($i = 1, 2, \dots, n$). If you have heights of $n = 100$ people, $x_i$ is the $i$-th person's height.
     
@@ -333,9 +337,9 @@ Both $\pi_k$ and $\lambda_{ik}$ are probabilities, which is why they feel re
 
   
 
-1. **$\pi_k$ (Global cluster weight — 1 index):** Before you measure a person's height, what is the probability they belong to group $k$? For example, $\pi_1 = 0.5$ (50% men) and $\pi_2 = 0.5$ (50% women). This is a property of the **whole population**, not any individual person, so it only needs $k$.
+1. **$\pi_k$ (Global cluster weight — 1 index):** ***BEFORE*** you measure a person's height, what is the probability they belong to group $k$? For example, $\pi_1 = 0.5$ (50% men) and $\pi_2 = 0.5$ (50% women). This is a property of the **whole population**, not any individual person, so it only needs $k$.
     
-2. **$\lambda_{ik}$ (Personal responsibility — 2 indices):** _After_ you look at person $i$'s actual data value $x_i$ (say, $185\text{ cm}$), what is the probability that **this specific person $i$** came from **cluster $k$**? Because the answer changes for every person $i$ and every cluster $k$, it needs both indices $(i, k)$.
+2. **$\lambda_{ik}$ (Personal responsibility — 2 indices):** ***AFTER*** you look at person $i$'s actual data value $x_i$ (say, $185\text{ cm}$), what is the probability that **this specific person $i$** came from **cluster $k$**? Because the answer changes for every person $i$ and every cluster $k$, it needs both indices $(i, k)$.
     
 
 > [!NOTE] most important
@@ -545,14 +549,4 @@ $$\hat{\lambda}_{ik} = \frac{c_{ik}}{\sum_{l=1}^K c_{il}} = \frac{\pi_k\,\mathca
 And look at what happens when you plug this $\hat{\lambda}_{ik}$ back into $\tilde{\mathcal{L}}(\theta, \lambda)$: inside the logarithm, $\frac{c_{ik}}{\hat{\lambda}_{ik}}$ becomes $\sum_{l=1}^K c_{il}$ (which no longer depends on $k$), so $\sum_k \hat{\lambda}_{ik} = 1$ pulls right out and $\tilde{\mathcal{L}}(\theta, \hat{\lambda})$ equals $\log \mathcal{L}(\theta)$ with **zero gap**—which is why your notes say the lower bound becomes **tight** at the current $\theta$.
 
   
-
 ---
-
-## 9. Paste into: Ordinary Least Squares section (Golden_Algebra_1.md)
-
-> [!NOTE] Projection vs weight vector
-> $X^\top w^*$ is the **projection** ⇒ lives in $\mathbb{R}^n$, the same space as $y$ <br>
-> $w^*$ itself is the **weight vector** ($\in \mathbb{R}^d$) that *parameterises* that projection <br>
-> Saying "$w^*$ is the projection" is sloppy shorthand, technically wrong
-
-> Column convention here ($X \in \mathbb{R}^{d × n}$, $L = \Vert{}X^\top w - y\Vert{}^2$). In the row convention used in the OLS derivation above it is $Xw^*$
