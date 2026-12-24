@@ -31,5 +31,6 @@
   "strictLineBreaks": true,
   "useMarkdownLinks": true,
   "showInlineTitle": true,
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "showLineNumber": false
 }

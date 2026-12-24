@@ -184,14 +184,18 @@ Boosting works with **underfit (high-bias)** weak learners, not only overfit one
 - High bias, low variance, very fast to train
 
 > **Input:** $S = \{(X_i, Y_i)\}_{i=1}^n$, weak learner $L$, rounds $T$ <br>
-> **Init:** $D_1(i) = \frac{1}{n}$ for all $i$ <br>
+> **Init:** $D_1(i) = \frac{1}{n}$ for all $i$ … (all datapoints given same weight initially) <br>
 > **For $t = 1, \ldots, T$:** <br>
 > 1. Train $H_t = L(S, D_t)$ (pass the weighted data, **or** sample a bag from $S$ according to $D_t$) <br>
-> 2. Weighted error $\varepsilon_t = \sum_iD_t(i)\,\mathbf{1}[H_t(X_i) \neq Y_i]$ <br>
-> 3. Classifier weight $\alpha_t = \ln\sqrt{\dfrac{1 - \varepsilon_t}{\varepsilon_t}} = \dfrac{1}{2}\ln\dfrac{1 - \varepsilon_t}{\varepsilon_t}$ <br>
+> 2. Weighted error $\varepsilon_t = \sum_iD_t(i)\,\mathbf{1}[H_t(X_i) \neq Y_i]$ … (0-1 error by taking mistakes of weighted data points) <br>
+> 3. Classifier weight $\alpha_t = \ln\sqrt{\dfrac{1 - \varepsilon_t}{\varepsilon_t}} = \dfrac{1}{2}\ln\dfrac{1 - \varepsilon_t}{\varepsilon_t}$ … (scaled weighted error only) <br>
 > 4. Update: $\hat{D}_{t+1}(i) = D_t(i)\cdot\begin{cases}e^{\alpha_t} & H_t(X_i) \neq Y_i\ \text{(mistake)}\\ e^{-\alpha_t} & H_t(X_i) = Y_i\ \text{(correct)}\end{cases}$ <br>
 > 5. Normalise: $D_{t+1}(i) = \hat{D}_{t+1}(i)/Z_{t+1}$ so that $\sum_iD_{t+1}(i) = 1$ <br>
 > **Output:** $H^*(x) = \text{sign}\left(\sum_{t=1}^T\alpha_tH_t(x)\right)$
+
+Interesting that *datapoints* are weighted by $e^{\alpha_t}$ or $e^{-\alpha_t}$ → but $\alpha_t$ is *classifier* weight
+
+> Also the new weight $\hat{D}_{t+1}$ is effectively $D_t(i) \cdot \sqrt{\dfrac{1 - \varepsilon_t}{\varepsilon_t}}$ isn’t it
 
 > [!NOTE] Indexing
 > The lecture initialises $D_0$ but then trains on $D_t$ starting at $t = 1$. Written here with $D_1$ = uniform
@@ -296,7 +300,8 @@ Regression for classification. $y^2 = 1$ ⇒ $\ (G(x) - y)^2 = (yG(x) - 1)^2 = (
 
 ### SVM as loss + regularisation
 
-Soft-margin SVM: $\ \min_{W,\xi}\ \frac{1}{2}\Vert{}W\Vert{}^2 + C\sum_i\xi_i$ s.t. $y_iW^\top X_i + \xi_i \geq 1,\ \xi_i \geq 0$. $\ \xi_i$ = slack ("bribe") that lets $X_i$ violate the margin
+Soft-margin SVM: $\ \min_{W,\xi}\ \frac{1}{2}\Vert{}W\Vert{}^2 + C\sum_i\xi_i$ s.t. $y_iW^\top X_i \geq 1 - \xi_i,\ \xi_i \geq 0$ <br>
+$\ \xi_i$ = slack ("bribe") that lets $X_i$ violate the margin
 
 
 > [!TIP] Yo this is easy!!
