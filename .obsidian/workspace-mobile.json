@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ArunRajkumar_PRML/Lec 52-65.md",
+                "file": "ArunRajkumar_PRML/Lec 65+.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Lec 52-65"
+              "title": "Lec 65+"
             }
           }
         ]
@@ -151,7 +151,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "ArunRajkumar_PRML/Lec 52-65.md",
+            "file": "ArunRajkumar_PRML/Lec 65+.md",
             "followCursor": false,
             "showSearch": true,
             "searchQuery": ""
@@ -176,8 +176,8 @@
   },
   "active": "4bcec3af5845441b",
   "lastOpenFiles": [
-    "ArunRajkumar_PRML/Lec 41-51.md",
     "ArunRajkumar_PRML/Lec 52-65.md",
+    "ArunRajkumar_PRML/Lec 41-51.md",
     "ArunRajkumar_PRML/Lec 65+.md",
     "Untitled.md",
     "Templates/Template - Boxed.md",
