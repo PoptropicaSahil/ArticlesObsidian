@@ -32,5 +32,31 @@
   "useMarkdownLinks": true,
   "showInlineTitle": true,
   "showUnsupportedFiles": true,
-  "showLineNumber": false
+  "showLineNumber": false,
+  "mobileToolbarButtons": [
+    "editor:undo",
+    "editor:redo",
+    "editor:toggle-inline-math",
+    "editor:insert-table",
+    "editor:toggle-blockquote",
+    "editor:set-heading",
+    "change-case:upper",
+    "editor:toggle-bold",
+    "editor:toggle-italics",
+    "editor:toggle-code",
+    "editor:toggle-bullet-list",
+    "editor:indent-list",
+    "editor:unindent-list",
+    "editor:toggle-numbered-list",
+    "insert-template",
+    "editor:insert-horizontal-rule",
+    "editor:insert-callout",
+    "editor:insert-mathblock",
+    "editor:insert-codeblock",
+    "editor:attach-file",
+    "editor:insert-wikilink",
+    "editor:formatting-keyboard",
+    "editor:block-keyboard",
+    "editor:contextual-options"
+  ]
 }

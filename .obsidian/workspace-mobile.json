@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f7222c419a1489ab",
+        "id": "179996cf85df8162",
         "type": "tabs",
         "children": [
           {
-            "id": "4bcec3af5845441b",
+            "id": "eb24ee9514961ae7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ArunRajkumar_PRML/Lec 65+.md",
-                "mode": "preview",
-                "source": true,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Lec 65+"
+              "title": "New tab"
             }
           }
         ]
@@ -153,7 +146,6 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "ArunRajkumar_PRML/Lec 65+.md",
             "followCursor": false,
             "showSearch": true,
             "searchQuery": ""
@@ -176,11 +168,22 @@
       "obsidian-excalidraw-plugin:New drawing": true
     }
   },
-  "active": "4bcec3af5845441b",
+  "active": "eb24ee9514961ae7",
   "lastOpenFiles": [
+    "HelloInterview_MLSystemDesign_BotDetection/www-hellointerview-com-learn-ml-system-design-problem-breakd 2.md",
+    "HelloInterview_MLSystemDesign_VideoRecommendation/source.md",
+    "HelloInterview_MLSystemDesign_BotDetection/source.md",
+    "HelloInterview_MLSystemDesign_HarmfulContentDetection/source.md",
+    "Anthropic_BuildEffectiveAgents/www-anthropic-com-research-building-effective-agents.md",
+    "Anthropic_BuildEffectiveAgents/source.md",
+    "Anthropic_ScalingManagedAgents/source.md",
+    "Anthropic_ContextualRetrieval/source.md",
+    "Anthropic_ScalingManagedAgents/www-anthropic-com-research-managed-agents.md",
+    "Anthropic_ContextualRetrieval/www-anthropic-com-research-contextual-retrieval.md",
+    "Anthropic_ScalingManagedAgents",
+    "ArunRajkumar_PRML/Lec 65+.md",
     "ArunRajkumar_PRML/Lec 52-65.md",
     "ArunRajkumar_PRML/Lec 41-51.md",
-    "ArunRajkumar_PRML/Lec 65+.md",
     "Untitled.md",
     "Templates/Template - Boxed.md",
     "ArunRajkumar_PRML/Lec 31-40.md",
@@ -205,16 +208,6 @@
     "ArunRajkumar_PRML/figures/Pasted image 20261108061207.png",
     "ArunRajkumar_PRML/figures/fig_nb_boundary.png",
     "ArunRajkumar_PRML/figures",
-    "ArunRajkumar_PRML/Golden Algebra 6.md",
-    "Templates/Template - Tick mark.md",
-    "ArunRajkumar_PRML/Lec 52-65 Gemini.md",
-    "ArunRajkumar_PRML/Lectures 41-51.md",
-    "ArunRajkumar_PRML/Lecture 30+.md",
-    "ArunRajkumar_PRML/Golden Algebra 5.md",
-    "Scratch.md",
-    "README.md",
-    "ArunRajkumar_PRML/Golden Algebra 4.md",
-    "Lecture 13-30.md",
     "ArunRajkumar_PRML",
     "AleksaGordic_FlashAttention",
     "Templates",
@@ -223,7 +216,6 @@
     "AlisaLiu_MathNotes/source.txt",
     "SumanDebnath_DistributedTraining/source.txt",
     "Netflix_GenRec/source.txt",
-    "AleksaGodric_vLLM/source.txt",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
